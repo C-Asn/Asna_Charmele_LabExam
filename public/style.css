@@ -1,0 +1,162 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 22px;
+    background: radial-gradient(ellipse at 20% 6%, #152230, transparent 66%),
+                linear-gradient(145deg, #192c40, #2e5681);
+    color: white;
+    font-family: "Archivo Black", "Arial Black", Arial, sans-serif;
+}
+
+.card {
+    width: 100%;
+    max-width: 334px;
+    padding: 26px 32px;
+    background: #0a1b2c;
+    border-radius: 10px;
+    box-shadow: -11px 11px 4px rgb(0 0 0 / 25%);
+}
+
+.login {
+    min-height: 333px;
+    padding-top: 28px;
+}
+
+.register {
+    min-height: 434px;
+}
+
+h1 {
+    margin: 0 0 11px;
+    font-size: 24px;
+    line-height: 28px;
+    font-weight: 900;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+.login h1 {
+    margin-bottom: 5px;
+}
+
+h1 span {
+    color: #3772b7;
+}
+
+a, .terms, summary {
+    color: #91b6df;
+}
+
+.navigation {
+    margin: 0 0 13px;
+    text-align: center;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.register .navigation {
+    margin: 12px 0 0;
+}
+
+.field {
+    margin-bottom: 11px;
+}
+
+.field label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.field input {
+    display: block;
+    width: 100%;
+    height: 38px;
+    padding: 0 12px;
+    border: 0;
+    border-radius: 13px;
+    background: #1f2e3d;
+    color: white;
+    font: 14px Arial, sans-serif;
+}
+
+.login .field:last-of-type {
+    margin-bottom: 4px;
+}
+
+.terms {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.terms input {
+    margin: 0;
+    accent-color: #7aa5d7;
+}
+
+.terms, .password-help {
+    margin-bottom: 12px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+summary {
+    width: fit-content;
+    cursor: pointer;
+    list-style: none;
+    text-decoration: underline;
+}
+
+summary::-webkit-details-marker {
+    display: none;
+}
+
+button {
+    width: 100%;
+    min-height: 40px;
+    border: 0;
+    background: linear-gradient(90deg, #4358c2 29%, #202a5c 68%);
+    color: white;
+    font: inherit;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    filter: brightness(1.18);
+}
+
+:focus-visible {
+    outline: 2px solid #91b6df;
+    outline-offset: 3px;
+}
+
+.message {
+    padding: 9px 12px;
+    margin: 0 0 12px;
+    border-radius: 6px;
+    font: 13px/1.45 Arial, sans-serif;
+}
+
+ul.message {
+    padding-left: 26px;
+}
+
+.error {
+    background: #482833;
+    color: #ffdae0;
+}
+
+.success {
+    background: #173c36;
+    color: #c4f9df;
+}
